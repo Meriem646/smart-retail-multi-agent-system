@@ -1,0 +1,11 @@
+# Versions in comments are the ones the test suite was run with.
+streamlit>=1.50            # tested 1.67
+torch>=2.2                 # tested 2.15 (CPU is enough)
+torchvision>=0.17          # tested 0.29
+tensorflow>=2.16           # tested 2.21 (Keras 3, needed to read the .keras file)
+scikit-learn==1.6.1        # EXACT version that created logistic_regression_balanced.pkl
+joblib>=1.3
+numpy>=1.26
+pandas>=2.0
+pillow>=10.0
+plotly>=5.20

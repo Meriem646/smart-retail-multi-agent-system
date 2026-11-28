@@ -1,0 +1,3 @@
+class_name,aisle_id
+# Copy to product_aisle_mapping.csv and fill in ONLY with a validated mapping.
+# One row per CNN class: 196_stationery, 131_chocolate, 190_tissue, 173_personal_hygiene, 148_candy
